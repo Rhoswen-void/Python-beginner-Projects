@@ -1,0 +1,23 @@
+multithreading: Used to perform multiple tasks concurrently (multitasking)
+                Good for I/O bound tasks like reading files or fetching data from APIs
+                threading. Thread(target = my_function)
+
+
+from PyQt5.QtWidgets import QApplication, QMainWindow -> used to display the main window of the GUI
+
+from PyQt5.QtGui import QIcon -> used to set an icon of the GUI window
+
+from PyQt5.QtWidgets import QMainWindow,QApplication,QLabel -> where QLabel is used to Label the main window with txt
+
+from PyQt5.QtGui import QFont -> This is used to change the font of the labels
+
+from PyQt5.QtCore import Qt -> used to change alignments of the labels
+
+from PyQt5.QtWidgets import QMainWindow,QApplication,QLabel,QWidget,QVBoxLayout,QHBoxLayout,QGridLayout -> Used to layout the output
+
+To add functionality to any part of the GUI we need use: eg(Checkbox)
+    checkbox.<signal>.connect(self,function)
+
+
+
+
