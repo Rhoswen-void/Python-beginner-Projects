@@ -1,6 +1,7 @@
 #Hangman game in python
 import random
 
+#A fixed list of words stored as a tuple. Making them immutable and preventing any accidental changes
 words = (
     # Fruits & Food
     "apple", "orange", "banana", "coconut", "pineapple", "strawberry", 
@@ -32,6 +33,7 @@ words = (
     "quicksand", "vortex", "blizzard", "treacherous", "serendipity",
 )
 
+#A dictionary to store the hangman ascii art for each stage of the game. The keys represent the number of letters guessed wrongly.
 hangman_art = { 
     0: (
         "  +---+",
@@ -98,16 +100,22 @@ hangman_art = {
     ),
 }
 
+#A function that displays every stage of the hangman ascii art based on the number of wrong guesses
 def display_man(wrong_guesses):
     for i in hangman_art[wrong_guesses]:
         print(i)
 
+#This basically shows how many the length of the word and how many of the letters are guessed along with their proper placement and the ones that 
+#are not guessed are shown as underscores
 def display_hint(hint):
     print(" ".join(hint))
 
+#This is the end of the game and is only executed when either the total number of guesses are exhausted or
+#The player has properly guessed the word.
 def display_answer(answer):
     print("The word was:",answer)
 
+#Main func that runs the game and handles the logic of the game.
 def main():
     answer = random.choice(words)
     hint = ["_"]*len(answer)
