@@ -29,5 +29,5 @@ No build step is required—these are Python scripts.
 
 1. Clone the repository and enter it:
    ```bash
-   git clone <your-repo-url>
+   git clone <https://github.com/Rhoswen-void/Python-beginner-Projects.git>
    cd <your-repo-folder>
